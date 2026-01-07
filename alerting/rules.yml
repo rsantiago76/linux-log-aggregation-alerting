@@ -1,0 +1,8 @@
+rules:
+  - id: auth_failures
+    match: "Failed password"
+    severity: high
+    threshold_per_minute: 10
+notifiers:
+  - type: webhook
+    url: "https://example.com/webhook"
